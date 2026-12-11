@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Forecast App</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="container">
+
+        <header>
+            <h1>Weather App</h1>
+            <p>Check the weather anywhere in the world</p>
+        </header>
+
+        <form class="search-box" id="searchForm">
+            <label for="cityInput" class="visually-hidden">City name</label>
+            <input type="search" id="cityInput" placeholder="City, state or country" required autocomplete="off">
+            <button type="submit" id="searchBtn">Search</button>
+        </form>
+
+        <p id="errorMessage" role="alert"></p>
+
+        <section class="weather-card" aria-live="polite">
+
+            <h2 id="cityName">New Delhi</h2>
+            <p id="date">Current Weather</p>
+
+            <div class="current-weather">
+                <span id="weatherIcon" role="img" aria-label="Sunny">☀️</span>
+
+                <div>
+                    <p id="temperature" class="temp">--°C</p>
+                    <p id="description">Loading...</p>
+                </div>
+            </div>
+
+            <dl class="weather-details">
+                <div class="detail">
+                    <dt>Humidity</dt>
+                    <dd id="humidity">--%</dd>
+                </div>
+                <div class="detail">
+                    <dt>Wind Speed</dt>
+                    <dd id="windSpeed">-- km/h</dd>
+                </div>
+                <div class="detail">
+                    <dt>Feels Like</dt>
+                    <dd id="feelsLike">--°C</dd>
+                </div>
+            </dl>
+        </section>
+
+        <section class="forecast-section">
+            <h2>5-Day Forecast</h2>
+            <div class="forecast-container" id="forecastContainer" aria-live="polite">
+                <p class="loading">Loading forecast…</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>Weather data provided by <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a></p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
