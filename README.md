@@ -25,12 +25,7 @@ The Geocoding API finds the latitude and longitude for that place.
 The app checks whether the search is a country, a state or a city and picks the best match.
 The Forecast API returns the current weather and the next 5 days for those coordinates.
 The page updates with the new data.
-Project Structure
-weather-app/
-├── index.html    # Page structure
-├── style.css     # Styling and responsive layout
-├── script.js     # API calls and page updates
-└── README.md
+
 Future Improvements
 Switch between °C and °F
 Detect the user's location automatically
